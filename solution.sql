@@ -215,6 +215,6 @@ REVOKE uni-readonly FROM student_portal;
 
 
 -- Q17
-pg_dump -U postgres -D university_db -F "D:/backup.sql"
+pg_dump -U postgres -D university_db -F "D:/backup.sql"    -- another: pg_dump -U postgres company_db > "D:\backup.sql"
 pg_dump -U postgres -D university_db -F "D:/backup.sql" --schema-only
 pg_dump -U postgres -D university_db -F "D:/backup.sql" --data-only
